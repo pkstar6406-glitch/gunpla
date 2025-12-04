@@ -1,0 +1,5 @@
+{
+  "name": "Gunpla Scout - 鋼普拉模型偵查",
+  "description": "一個科幻風格的應用程式，使用 Gemini AI 與 Google 搜尋來查找鋼彈模型 (Gunpla) 的詳細規格、發售日期與價格資訊。",
+  "requestFramePermissions": []
+}
